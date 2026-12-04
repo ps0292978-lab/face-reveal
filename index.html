@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050608">
+  <title>A Little Surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="scene" aria-label="Animated ASCII portrait"></canvas>
+
+  <section id="intro" class="intro">
+    <div class="spark">✦</div>
+    <p class="eyebrow">A LITTLE SURPRISE</p>
+    <h1>Something special<br>is waiting for you</h1>
+    <p class="sub">Tap below when you're ready</p>
+    <button id="start" disabled>PREPARING...</button>
+  </section>
+
+  <div id="terminal" class="terminal" aria-hidden="true">
+    <div class="terminal-title">PORTRAIT_RECONSTRUCTION.exe</div>
+    <pre id="terminalText"></pre>
+  </div>
+
+  <div id="caption" class="caption">A MOMENT MADE OF A THOUSAND LITTLE DETAILS</div>
+  <div id="error" class="error" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
